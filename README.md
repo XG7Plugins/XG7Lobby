@@ -1,3 +1,5 @@
+# CURRENTLY WORKING ON A NEW ARCHITECTURE, THIS CODE MAY BE OUTDATED
+
 # XG7Lobby
 
 XG7Lobby the best option for your lobby/hub management
